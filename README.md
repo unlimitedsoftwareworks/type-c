@@ -1,4 +1,10 @@
 
+> [!NOTE]
+> This repository is now archived.
+> Development has moved to https://github.com/typec-lang/typec
+
+<br/>
+<br/>
 <img align="center" src='assets/logo.png' width='100%'>
 <br/>
 
